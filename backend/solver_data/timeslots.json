@@ -1,0 +1,462 @@
+[
+  {
+    "day_num": 1,
+    "slot_num": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 1,
+    "slot_num": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 1,
+    "slot_num": 3,
+    "start_time": "11:10",
+    "end_time": "12:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 1,
+    "slot_num": 4,
+    "start_time": "12:10",
+    "end_time": "13:10",
+    "usable_for_years": [
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 1,
+    "slot_num": 5,
+    "start_time": "13:10",
+    "end_time": "14:10",
+    "usable_for_years": [
+      "FY1",
+      "SY"
+    ]
+  },
+  {
+    "day_num": 1,
+    "slot_num": 6,
+    "start_time": "14:10",
+    "end_time": "15:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 1,
+    "slot_num": 7,
+    "start_time": "15:10",
+    "end_time": "16:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 1,
+    "slot_num": 8,
+    "start_time": "16:10",
+    "end_time": "17:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 2,
+    "slot_num": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 2,
+    "slot_num": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 2,
+    "slot_num": 3,
+    "start_time": "11:10",
+    "end_time": "12:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 2,
+    "slot_num": 4,
+    "start_time": "12:10",
+    "end_time": "13:10",
+    "usable_for_years": [
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 2,
+    "slot_num": 5,
+    "start_time": "13:10",
+    "end_time": "14:10",
+    "usable_for_years": [
+      "FY1",
+      "SY"
+    ]
+  },
+  {
+    "day_num": 2,
+    "slot_num": 6,
+    "start_time": "14:10",
+    "end_time": "15:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 2,
+    "slot_num": 7,
+    "start_time": "15:10",
+    "end_time": "16:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 2,
+    "slot_num": 8,
+    "start_time": "16:10",
+    "end_time": "17:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 3,
+    "slot_num": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 3,
+    "slot_num": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 3,
+    "slot_num": 3,
+    "start_time": "11:10",
+    "end_time": "12:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 3,
+    "slot_num": 4,
+    "start_time": "12:10",
+    "end_time": "13:10",
+    "usable_for_years": [
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 3,
+    "slot_num": 5,
+    "start_time": "13:10",
+    "end_time": "14:10",
+    "usable_for_years": [
+      "FY1",
+      "SY"
+    ]
+  },
+  {
+    "day_num": 3,
+    "slot_num": 6,
+    "start_time": "14:10",
+    "end_time": "15:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 3,
+    "slot_num": 7,
+    "start_time": "15:10",
+    "end_time": "16:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 3,
+    "slot_num": 8,
+    "start_time": "16:10",
+    "end_time": "17:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 4,
+    "slot_num": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 4,
+    "slot_num": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 4,
+    "slot_num": 3,
+    "start_time": "11:10",
+    "end_time": "12:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 4,
+    "slot_num": 4,
+    "start_time": "12:10",
+    "end_time": "13:10",
+    "usable_for_years": [
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 4,
+    "slot_num": 5,
+    "start_time": "13:10",
+    "end_time": "14:10",
+    "usable_for_years": [
+      "FY1",
+      "SY"
+    ]
+  },
+  {
+    "day_num": 4,
+    "slot_num": 6,
+    "start_time": "14:10",
+    "end_time": "15:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 4,
+    "slot_num": 7,
+    "start_time": "15:10",
+    "end_time": "16:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 4,
+    "slot_num": 8,
+    "start_time": "16:10",
+    "end_time": "17:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 5,
+    "slot_num": 1,
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 5,
+    "slot_num": 2,
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 5,
+    "slot_num": 3,
+    "start_time": "11:10",
+    "end_time": "12:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 5,
+    "slot_num": 4,
+    "start_time": "12:10",
+    "end_time": "13:10",
+    "usable_for_years": [
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 5,
+    "slot_num": 5,
+    "start_time": "13:10",
+    "end_time": "14:10",
+    "usable_for_years": [
+      "FY1",
+      "SY"
+    ]
+  },
+  {
+    "day_num": 5,
+    "slot_num": 6,
+    "start_time": "14:10",
+    "end_time": "15:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 5,
+    "slot_num": 7,
+    "start_time": "15:10",
+    "end_time": "16:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  },
+  {
+    "day_num": 5,
+    "slot_num": 8,
+    "start_time": "16:10",
+    "end_time": "17:10",
+    "usable_for_years": [
+      "FY1",
+      "SY",
+      "TY",
+      "FY"
+    ]
+  }
+]

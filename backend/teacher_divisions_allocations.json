@@ -1,0 +1,2544 @@
+{
+  "FY1": {
+    "core_lecture_allocations": [
+      {
+        "allocation_id": "FY1-CPPS-A",
+        "subject_code": "CPPS",
+        "division_id": "A",
+        "teacher_id": "DeepaliP",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPS-B",
+        "subject_code": "CPPS",
+        "division_id": "B",
+        "teacher_id": "PB",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPS-C",
+        "subject_code": "CPPS",
+        "division_id": "C",
+        "teacher_id": "ShreyaM",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPS-D",
+        "subject_code": "CPPS",
+        "division_id": "D",
+        "teacher_id": "TS",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DECO-A",
+        "subject_code": "DECO",
+        "division_id": "A",
+        "teacher_id": "HT",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DECO-B",
+        "subject_code": "DECO",
+        "division_id": "B",
+        "teacher_id": "HT",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DECO-C",
+        "subject_code": "DECO",
+        "division_id": "C",
+        "teacher_id": "TD",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DECO-D",
+        "subject_code": "DECO",
+        "division_id": "D",
+        "teacher_id": "TD",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      }
+    ],
+    "core_lab_allocations": [
+      {
+        "allocation_id": "FY1-DEL-A-1",
+        "subject_code": "DEL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "HT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-A-2",
+        "subject_code": "DEL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "TD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-B-1",
+        "subject_code": "DEL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "HT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-B-2",
+        "subject_code": "DEL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "TD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-B-3",
+        "subject_code": "DEL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "HT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-A-3",
+        "subject_code": "DEL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "HT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-C-1",
+        "subject_code": "DEL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "TD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-C-2",
+        "subject_code": "DEL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "HT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-C-3",
+        "subject_code": "DEL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "TD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-D-1",
+        "subject_code": "DEL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "TD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-D-2",
+        "subject_code": "DEL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "HT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-DEL-D-3",
+        "subject_code": "DEL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "TD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-A-1",
+        "subject_code": "CPPSL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "DeepaliP",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-A-2",
+        "subject_code": "CPPSL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "TeachingAss",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-A-3",
+        "subject_code": "CPPSL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "DeepaliP",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-B-1",
+        "subject_code": "CPPSL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "TeachingAss",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-B-2",
+        "subject_code": "CPPSL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "DeepaliP",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-B-3",
+        "subject_code": "CPPSL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "TeachingAss",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-C-1",
+        "subject_code": "CPPSL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "AMM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-C-2",
+        "subject_code": "CPPSL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "TS",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-C-3",
+        "subject_code": "CPPSL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "TeachingAss",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-D-1",
+        "subject_code": "CPPSL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "TS",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-D-2",
+        "subject_code": "CPPSL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "AMM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY1-CPPSL-D-3",
+        "subject_code": "CPPSL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "TS",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      }
+    ],
+    "elective_lecture_allocations": [],
+    "elective_lab_allocations": []
+  },
+  "SY": {
+    "core_lecture_allocations": [
+      {
+        "allocation_id": "SY-DS-A",
+        "subject_code": "DS",
+        "division_id": "A",
+        "teacher_id": "SC",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DS-B",
+        "subject_code": "DS",
+        "division_id": "B",
+        "teacher_id": "AshwiniM",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DS-C",
+        "subject_code": "DS",
+        "division_id": "C",
+        "teacher_id": "AM",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DS-D",
+        "subject_code": "DS",
+        "division_id": "D",
+        "teacher_id": "AJ",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MA-A",
+        "subject_code": "MA",
+        "division_id": "A",
+        "teacher_id": "PS",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MA-B",
+        "subject_code": "MA",
+        "division_id": "B",
+        "teacher_id": "PS",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MA-C",
+        "subject_code": "MA",
+        "division_id": "C",
+        "teacher_id": "DP",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MA-D",
+        "subject_code": "MA",
+        "division_id": "D",
+        "teacher_id": "NG",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      }
+    ],
+    "core_lab_allocations": [
+      {
+        "allocation_id": "SY-DSL-A-1",
+        "subject_code": "DSL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "SC",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-A-2",
+        "subject_code": "DSL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "AM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-A-3",
+        "subject_code": "DSL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "SC",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-A-4",
+        "subject_code": "DSL",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "SC",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-B-1",
+        "subject_code": "DSL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "AshwiniM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-B-2",
+        "subject_code": "DSL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "ML",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-B-3",
+        "subject_code": "DSL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "AshwiniM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-B-4",
+        "subject_code": "DSL",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "AshwiniM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-C-1",
+        "subject_code": "DSL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "AM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-C-2",
+        "subject_code": "DSL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "DP",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-C-3",
+        "subject_code": "DSL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "AM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-C-4",
+        "subject_code": "DSL",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "AM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-D-1",
+        "subject_code": "DSL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "AJ",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-D-2",
+        "subject_code": "DSL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "SD",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-D-3",
+        "subject_code": "DSL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "AJ",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DSL-D-4",
+        "subject_code": "DSL",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "AJ",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-A-1",
+        "subject_code": "MAL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "PS",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-A-2",
+        "subject_code": "MAL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "PS",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-A-3",
+        "subject_code": "MAL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "PS",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-A-4",
+        "subject_code": "MAL",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "PS",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-B-1",
+        "subject_code": "MAL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "PS",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-B-2",
+        "subject_code": "MAL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "DP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-B-3",
+        "subject_code": "MAL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "NG",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-B-4",
+        "subject_code": "MAL",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "PS",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-C-1",
+        "subject_code": "MAL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "DP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-C-2",
+        "subject_code": "MAL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "DP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-C-3",
+        "subject_code": "MAL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "DP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-C-4",
+        "subject_code": "MAL",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "DP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-D-1",
+        "subject_code": "MAL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "NG",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-D-2",
+        "subject_code": "MAL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "NG",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-D-3",
+        "subject_code": "MAL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "NG",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-MAL-D-4",
+        "subject_code": "MAL",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "NG",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-A-1",
+        "subject_code": "DEVL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "CN",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-A-2",
+        "subject_code": "DEVL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "BM",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-A-3",
+        "subject_code": "DEVL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "CN",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-A-4",
+        "subject_code": "DEVL",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "CN",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-B-1",
+        "subject_code": "DEVL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "CN",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-B-2",
+        "subject_code": "DEVL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "ShivaniP",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-B-3",
+        "subject_code": "DEVL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "CN",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-B-4",
+        "subject_code": "DEVL",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "ShivaniP",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-C-1",
+        "subject_code": "DEVL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "KK",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-C-2",
+        "subject_code": "DEVL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "SV",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-C-3",
+        "subject_code": "DEVL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "KK",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-C-4",
+        "subject_code": "DEVL",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "KK",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-D-1",
+        "subject_code": "DEVL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "SV",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-D-2",
+        "subject_code": "DEVL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "AR",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-D-3",
+        "subject_code": "DEVL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "SV",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "SY-DEVL-D-4",
+        "subject_code": "DEVL",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "AR",
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      }
+    ],
+    "elective_lecture_allocations": [
+      {
+        "allocation_id": "SY-OE-DS",
+        "subject_code": "OE-DS",
+        "divisions": [
+          {
+            "division_id": "FoDBMS",
+            "teacher_id": "RRP"
+          },
+          {
+            "division_id": "PoSE",
+            "teacher_id": "SO"
+          },
+          {
+            "division_id": "KOTLIN-1",
+            "teacher_id": "IT_DEPT_1"
+          },
+          {
+            "division_id": "KOTLIN-2",
+            "teacher_id": "IT_DEPT_2"
+          },
+          {
+            "division_id": "KOTLIN-3",
+            "teacher_id": "IT_DEPT_3"
+          }
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 5
+      },
+      {
+        "allocation_id": "SY-OE-AM-ES",
+        "subject_code": "OE-AM/ES",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 0
+      }
+    ],
+    "elective_lab_allocations": []
+  },
+  "TY": {
+    "core_lecture_allocations": [
+      {
+        "allocation_id": "TY-TOC-A",
+        "subject_code": "TOC",
+        "division_id": "A",
+        "teacher_id": "AK",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-B",
+        "subject_code": "TOC",
+        "division_id": "B",
+        "teacher_id": "AR",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-C",
+        "subject_code": "TOC",
+        "division_id": "C",
+        "teacher_id": "KD",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-D",
+        "subject_code": "TOC",
+        "division_id": "D",
+        "teacher_id": "KD",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-ML-A",
+        "subject_code": "ML",
+        "division_id": "A",
+        "teacher_id": "MT",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-ML-B",
+        "subject_code": "ML",
+        "division_id": "B",
+        "teacher_id": "SD",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-ML-C",
+        "subject_code": "ML",
+        "division_id": "C",
+        "teacher_id": "BM",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-ML-D",
+        "subject_code": "ML",
+        "division_id": "D",
+        "teacher_id": "SV",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNS-A",
+        "subject_code": "CNS",
+        "division_id": "A",
+        "teacher_id": "ML",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNS-B",
+        "subject_code": "CNS",
+        "division_id": "B",
+        "teacher_id": "ShivaniP",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNS-C",
+        "subject_code": "CNS",
+        "division_id": "C",
+        "teacher_id": "AP",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNS-D",
+        "subject_code": "CNS",
+        "division_id": "D",
+        "teacher_id": "DJ",
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      }
+    ],
+    "core_lab_allocations": [
+      {
+        "allocation_id": "TY-TOC-TUT-A-1",
+        "subject_code": "TOC-TUT",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "AK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-TUT-A-2",
+        "subject_code": "TOC-TUT",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "AK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-TUT-B-1",
+        "subject_code": "TOC-TUT",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "AR",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-TUT-B-2",
+        "subject_code": "TOC-TUT",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "AR",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-TUT-C-1",
+        "subject_code": "TOC-TUT",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "KD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-TUT-C-2",
+        "subject_code": "TOC-TUT",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "KD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-TUT-D-1",
+        "subject_code": "TOC-TUT",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "KD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-TOC-TUT-D-2",
+        "subject_code": "TOC-TUT",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "KD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-A-1",
+        "subject_code": "MLL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "MT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-A-2",
+        "subject_code": "MLL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "SD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-A-3",
+        "subject_code": "MLL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "MT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-A-4",
+        "subject_code": "MLL",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "SD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-B-1",
+        "subject_code": "MLL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "SD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-B-2",
+        "subject_code": "MLL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "MT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-B-3",
+        "subject_code": "MLL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "SD",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-B-4",
+        "subject_code": "MLL",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "MT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-C-1",
+        "subject_code": "MLL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "BM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-C-2",
+        "subject_code": "MLL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "SV",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-C-3",
+        "subject_code": "MLL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "BM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-C-4",
+        "subject_code": "MLL",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "SV",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-D-1",
+        "subject_code": "MLL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "SV",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-D-2",
+        "subject_code": "MLL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "BM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-D-3",
+        "subject_code": "MLL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "SV",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-MLL-D-4",
+        "subject_code": "MLL",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "BM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-A-1",
+        "subject_code": "CNSL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "ML",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-A-2",
+        "subject_code": "CNSL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "ShivaniP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-A-3",
+        "subject_code": "CNSL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "ML",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-A-4",
+        "subject_code": "CNSL",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "ShivaniP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-B-1",
+        "subject_code": "CNSL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "ShivaniP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-B-2",
+        "subject_code": "CNSL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "ML",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-B-3",
+        "subject_code": "CNSL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "ShivaniP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-B-4",
+        "subject_code": "CNSL",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "ML",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-C-1",
+        "subject_code": "CNSL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "AP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-C-2",
+        "subject_code": "CNSL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-C-3",
+        "subject_code": "CNSL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "AP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-C-4",
+        "subject_code": "CNSL",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-D-1",
+        "subject_code": "CNSL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-D-2",
+        "subject_code": "CNSL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "AP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-D-3",
+        "subject_code": "CNSL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-CNSL-D-4",
+        "subject_code": "CNSL",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "AP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      }
+    ],
+    "elective_lecture_allocations": [
+      {
+        "allocation_id": "TY-PEC-I",
+        "subject_code": "PEC-I",
+        "divisions": [
+          {
+            "division_id": "CGG-A",
+            "teacher_id": "RT"
+          },
+          {
+            "division_id": "CGG-B",
+            "teacher_id": "PG"
+          },
+          {
+            "division_id": "IOT",
+            "teacher_id": "SCK"
+          },
+          {
+            "division_id": "DMW-A",
+            "teacher_id": "SJ"
+          },
+          {
+            "division_id": "DMW-B",
+            "teacher_id": "SG"
+          }
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 5
+      },
+      {
+        "allocation_id": "TY-OE-IV",
+        "subject_code": "OE-IV",
+        "divisions": [
+          {
+            "division_id": "DSG-A",
+            "teacher_id": "CN"
+          },
+          {
+            "division_id": "DSG-B",
+            "teacher_id": "ManishaP"
+          },
+          {
+            "division_id": "DM-A",
+            "teacher_id": "PR"
+          },
+          {
+            "division_id": "DM-B",
+            "teacher_id": "JL"
+          },
+          {
+            "division_id": "DM-C",
+            "teacher_id": "BD"
+          },
+          {
+            "division_id": "DM-D",
+            "teacher_id": "KD"
+          }
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 6
+      }
+    ],
+    "elective_lab_allocations": [
+      {
+        "allocation_id": "TY-PEC-I-LAB-CGG-A-1",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "CGG-A",
+        "batch_number": 1,
+        "teacher_id": "RT",
+        "blocks_regular_divisions": [
+          "A"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-CGG-B-1",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "CGG-B",
+        "batch_number": 1,
+        "teacher_id": "PG",
+        "blocks_regular_divisions": [
+          "C"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-DMW-A-1",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "DMW-A",
+        "batch_number": 1,
+        "teacher_id": "SJ",
+        "blocks_regular_divisions": [
+          "A"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-DMW-B-1",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "DMW-B",
+        "batch_number": 1,
+        "teacher_id": "SG",
+        "blocks_regular_divisions": [
+          "C"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-IOT-1",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "IOT",
+        "batch_number": 1,
+        "teacher_id": "SCK",
+        "blocks_regular_divisions": [
+          "A",
+          "B"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-IOT-2",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "IOT",
+        "batch_number": 2,
+        "teacher_id": "SCK",
+        "blocks_regular_divisions": [
+          "C",
+          "D"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-CGG-A-2",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "CGG-A",
+        "batch_number": 2,
+        "teacher_id": "PG",
+        "blocks_regular_divisions": [
+          "A"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-CGG-B-2",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "CGG-B",
+        "batch_number": 2,
+        "teacher_id": "RT",
+        "blocks_regular_divisions": [
+          "C"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-DMW-A-2",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "DMW-A",
+        "batch_number": 2,
+        "teacher_id": "SG",
+        "blocks_regular_divisions": [
+          "A"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-DMW-B-2",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "DMW-B",
+        "batch_number": 2,
+        "teacher_id": "SJ",
+        "blocks_regular_divisions": [
+          "C"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-CGG-A-3",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "CGG-A",
+        "batch_number": 3,
+        "teacher_id": "RT",
+        "blocks_regular_divisions": [
+          "B"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-CGG-B-3",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "CGG-B",
+        "batch_number": 3,
+        "teacher_id": "PG",
+        "blocks_regular_divisions": [
+          "D"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-DMW-A-3",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "DMW-A",
+        "batch_number": 3,
+        "teacher_id": "SJ",
+        "blocks_regular_divisions": [
+          "B"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-DMW-B-3",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "DMW-B",
+        "batch_number": 3,
+        "teacher_id": "SG",
+        "blocks_regular_divisions": [
+          "D"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-CGG-A-4",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "CGG-A",
+        "batch_number": 4,
+        "teacher_id": "RT",
+        "blocks_regular_divisions": [
+          "B"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-CGG-B-4",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "CGG-B",
+        "batch_number": 4,
+        "teacher_id": "PG",
+        "blocks_regular_divisions": [
+          "D"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-DMW-A-4",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "DMW-A",
+        "batch_number": 4,
+        "teacher_id": "SJ",
+        "blocks_regular_divisions": [
+          "B"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "TY-PEC-I-LAB-DMW-B-4",
+        "subject_code": "PEC-I-LAB",
+        "division_id": "DMW-B",
+        "batch_number": 4,
+        "teacher_id": "SG",
+        "blocks_regular_divisions": [
+          "D"
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      }
+    ]
+  },
+  "FY": {
+    "core_lecture_allocations": [
+      {
+        "allocation_id": "FY-CC-A",
+        "subject_code": "CC",
+        "division_id": "A",
+        "teacher_id": "SA",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CC-B",
+        "subject_code": "CC",
+        "division_id": "B",
+        "teacher_id": "RRP",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CC-C",
+        "subject_code": "CC",
+        "division_id": "C",
+        "teacher_id": "KT",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CC-D",
+        "subject_code": "CC",
+        "division_id": "D",
+        "teacher_id": "KT",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQA-A",
+        "subject_code": "STQA",
+        "division_id": "A",
+        "teacher_id": "GBS",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQA-B",
+        "subject_code": "STQA",
+        "division_id": "B",
+        "teacher_id": "SO",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQA-C",
+        "subject_code": "STQA",
+        "division_id": "C",
+        "teacher_id": "MP",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQA-D",
+        "subject_code": "STQA",
+        "division_id": "D",
+        "teacher_id": "MP",
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 1
+      }
+    ],
+    "core_lab_allocations": [
+      {
+        "allocation_id": "FY-CCL-A-1",
+        "subject_code": "CCL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "SA",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-B-1",
+        "subject_code": "CCL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "RRP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-C-1",
+        "subject_code": "CCL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "KT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-D-1",
+        "subject_code": "CCL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "RRP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-A-2",
+        "subject_code": "CCL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "SA",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-B-2",
+        "subject_code": "CCL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "RRP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-C-2",
+        "subject_code": "CCL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "KT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-D-2",
+        "subject_code": "CCL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "KT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-A-3",
+        "subject_code": "CCL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "SA",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-B-3",
+        "subject_code": "CCL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "RRP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-C-3",
+        "subject_code": "CCL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "KT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-D-3",
+        "subject_code": "CCL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "AP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-A-4",
+        "subject_code": "CCL",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "SA",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-B-4",
+        "subject_code": "CCL",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "RRP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-C-4",
+        "subject_code": "CCL",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "KT",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-CCL-D-4",
+        "subject_code": "CCL",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "AP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-A-1",
+        "subject_code": "STQAL",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "GK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-B-1",
+        "subject_code": "STQAL",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "SO",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-C-1",
+        "subject_code": "STQAL",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "MP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-D-1",
+        "subject_code": "STQAL",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "MP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-A-2",
+        "subject_code": "STQAL",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "GK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-B-2",
+        "subject_code": "STQAL",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "SO",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-C-2",
+        "subject_code": "STQAL",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "MP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-D-2",
+        "subject_code": "STQAL",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "SO",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-A-3",
+        "subject_code": "STQAL",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "GK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-B-3",
+        "subject_code": "STQAL",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "SO",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-C-3",
+        "subject_code": "STQAL",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "MP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-D-3",
+        "subject_code": "STQAL",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "SO",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-A-4",
+        "subject_code": "STQAL",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "GK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-B-4",
+        "subject_code": "STQAL",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "SO",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-C-4",
+        "subject_code": "STQAL",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "MP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-STQAL-D-4",
+        "subject_code": "STQAL",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "SO",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-A-1",
+        "subject_code": "PEC-5",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "AK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-B-1",
+        "subject_code": "PEC-5",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "PB",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-C-1",
+        "subject_code": "PEC-5",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "AK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-D-1",
+        "subject_code": "PEC-5",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "RP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-A-2",
+        "subject_code": "PEC-5",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "PB",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-B-2",
+        "subject_code": "PEC-5",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "AK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-C-2",
+        "subject_code": "PEC-5",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "RP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-D-2",
+        "subject_code": "PEC-5",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "PB",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-A-3",
+        "subject_code": "PEC-5",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "RP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-B-3",
+        "subject_code": "PEC-5",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "RP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-C-3",
+        "subject_code": "PEC-5",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "PB",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-D-3",
+        "subject_code": "PEC-5",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-A-4",
+        "subject_code": "PEC-5",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-B-4",
+        "subject_code": "PEC-5",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "PB",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-C-4",
+        "subject_code": "PEC-5",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "RP",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-5-D-4",
+        "subject_code": "PEC-5",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-A-1",
+        "subject_code": "PEC-6",
+        "division_id": "A",
+        "batch_number": 1,
+        "teacher_id": "HM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-B-1",
+        "subject_code": "PEC-6",
+        "division_id": "B",
+        "batch_number": 1,
+        "teacher_id": "GK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-C-1",
+        "subject_code": "PEC-6",
+        "division_id": "C",
+        "batch_number": 1,
+        "teacher_id": "SCK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-D-1",
+        "subject_code": "PEC-6",
+        "division_id": "D",
+        "batch_number": 1,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-A-2",
+        "subject_code": "PEC-6",
+        "division_id": "A",
+        "batch_number": 2,
+        "teacher_id": "GK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-B-2",
+        "subject_code": "PEC-6",
+        "division_id": "B",
+        "batch_number": 2,
+        "teacher_id": "HM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-C-2",
+        "subject_code": "PEC-6",
+        "division_id": "C",
+        "batch_number": 2,
+        "teacher_id": "DJ",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-D-2",
+        "subject_code": "PEC-6",
+        "division_id": "D",
+        "batch_number": 2,
+        "teacher_id": "SCK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-A-3",
+        "subject_code": "PEC-6",
+        "division_id": "A",
+        "batch_number": 3,
+        "teacher_id": "HM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-B-3",
+        "subject_code": "PEC-6",
+        "division_id": "B",
+        "batch_number": 3,
+        "teacher_id": "GK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-C-3",
+        "subject_code": "PEC-6",
+        "division_id": "C",
+        "batch_number": 3,
+        "teacher_id": "HM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-D-3",
+        "subject_code": "PEC-6",
+        "division_id": "D",
+        "batch_number": 3,
+        "teacher_id": "SCK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-A-4",
+        "subject_code": "PEC-6",
+        "division_id": "A",
+        "batch_number": 4,
+        "teacher_id": "GK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-B-4",
+        "subject_code": "PEC-6",
+        "division_id": "B",
+        "batch_number": 4,
+        "teacher_id": "HM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-C-4",
+        "subject_code": "PEC-6",
+        "division_id": "C",
+        "batch_number": 4,
+        "teacher_id": "HM",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      },
+      {
+        "allocation_id": "FY-PEC-6-D-4",
+        "subject_code": "PEC-6",
+        "division_id": "D",
+        "batch_number": 4,
+        "teacher_id": "SCK",
+        "sessions_per_week": 1,
+        "hours_per_session": 2,
+        "rooms_required": 1
+      }
+    ],
+    "elective_lecture_allocations": [
+      {
+        "allocation_id": "FY-PEC-5-BI",
+        "subject_code": "PEC-5-BI",
+        "divisions": [
+          {
+            "division_id": "BI-A",
+            "teacher_id": "AK"
+          },
+          {
+            "division_id": "BI-B",
+            "teacher_id": "PB"
+          },
+          {
+            "division_id": "BI-C",
+            "teacher_id": "AshwiniM"
+          },
+          {
+            "division_id": "ADBMS",
+            "teacher_id": "RP"
+          }
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 4
+      },
+      {
+        "allocation_id": "FY-PEC-6",
+        "subject_code": "PEC-6",
+        "divisions": [
+          {
+            "division_id": "CV-A",
+            "teacher_id": "GK"
+          },
+          {
+            "division_id": "CV-B",
+            "teacher_id": "HM"
+          },
+          {
+            "division_id": "NLP",
+            "teacher_id": "KK"
+          }
+        ],
+        "sessions_per_week": 2,
+        "hours_per_session": 1,
+        "rooms_required": 3
+      },
+      {
+        "allocation_id": "FY-OEC-5-STQA",
+        "subject_code": "OEC-5-STQA",
+        "divisions": [
+          {
+            "division_id": "STQA",
+            "teacher_id": "MS"
+          },
+          {
+            "division_id": "MOOC",
+            "teacher_id": "MP"
+          }
+        ],
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 2
+      },
+      {
+        "allocation_id": "FY-OEC-6-DBMS",
+        "subject_code": "OEC-6-DBMS",
+        "divisions": [
+          {
+            "division_id": "DBMS",
+            "teacher_id": "MK"
+          },
+          {
+            "division_id": "AGILE-A",
+            "teacher_id": "PB"
+          },
+          {
+            "division_id": "AGILE-B",
+            "teacher_id": "AMM"
+          },
+          {
+            "division_id": "AGILE-C",
+            "teacher_id": "ManishaP"
+          }
+        ],
+        "sessions_per_week": 3,
+        "hours_per_session": 1,
+        "rooms_required": 4
+      }
+    ],
+    "elective_lab_allocations": []
+  }
+}

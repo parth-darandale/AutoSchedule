@@ -1,0 +1,188 @@
+[
+  {
+    "room_id": "6009",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6010",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6104",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6115",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6118",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6119",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6120",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6206",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6208",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6209",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6210",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6211",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6216",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6218",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6221",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6222",
+    "type": "LAB",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6102",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6103",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6201",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6202",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6204",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6205",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6416",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6501",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "6502",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": []
+  },
+  {
+    "room_id": "9305",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": [
+      "MDM",
+      "OE"
+    ]
+  },
+  {
+    "room_id": "9306",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": [
+      "MDM",
+      "Elective"
+    ]
+  },
+  {
+    "room_id": "9412",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": [
+      "MDM",
+      "Elective"
+    ]
+  },
+  {
+    "room_id": "9510",
+    "type": "CLASSROOM",
+    "is_active": true,
+    "allowed_subjects": [
+      "MDM",
+      "Elective"
+    ]
+  }
+]

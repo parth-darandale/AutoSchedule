@@ -1,0 +1,308 @@
+[
+  {
+    "faculty_id": "SDP",
+    "name": "Prof. Dr. Sonali Patil",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "DP",
+    "name": "Dr. Amruta Mahajan",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "CC",
+    "name": "Dr. Chetan Chauhan",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "RYS",
+    "name": "Mrs. Rohini Y. Sarode",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "AM",
+    "name": "Ms. Ashwini Matange",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "HT",
+    "name": "Ms. Harsha Talele",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "AJ",
+    "name": "Dr. Aparna Joshi",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "TK",
+    "name": "TK",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "KR",
+    "name": "Prof. Dr. K. Rajeswari",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SG",
+    "name": "Mr. Shailesh Galande",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SDT",
+    "name": "Prof. Dr. Sudeep D. Thepade",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SVS",
+    "name": "Prof. Dr. S. V. Shinde",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "GBS",
+    "name": "Dr. Govinda B. Sambare",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "RK",
+    "name": "Dr. Reena Kharat",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SA",
+    "name": "Dr. Srinivas Ambala",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "MT",
+    "name": "Dr. Mubin Tamboli",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "PG",
+    "name": "Dr. Pravin Game",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "RP",
+    "name": "Mr. Rahul Patil",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "BM",
+    "name": "Mrs. B. Mahalakshmi",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SV",
+    "name": "Mrs. Sushma Vispute",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "AK",
+    "name": "Mrs. Archana Kadam",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "AC",
+    "name": "Ms. Anagha Chaudhari",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "PS",
+    "name": "Mrs. Priya Surana",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "HM",
+    "name": "Mrs. Harshada Mhaske",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "AP",
+    "name": "Mr. Atul Pawar",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SCK",
+    "name": "Mrs. Smita Khairnar",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "RRP",
+    "name": "Mr. Rahul Pitale",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "KT",
+    "name": "Mr. Kapil Tajane",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "NG",
+    "name": "Mrs. Namrata Gawande",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "ML",
+    "name": "Dr. Meghana Lokhande",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "KD",
+    "name": "Dr. Ketan Desale",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SC",
+    "name": "Ms. Swati Chandurkar",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SO",
+    "name": "Mrs. Shraddha Ovale",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "KK",
+    "name": "Ms. Kavita Kolpe",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "GK",
+    "name": "Mr. Ganesh Kadam",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "MS",
+    "name": "Ms. Madhuri Suryavanshi",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SD",
+    "name": "Dr. Sarika Deokate",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "DPV",
+    "name": "Mrs. Dhanashree V. Patil",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SP",
+    "name": "Ms. Shivani Pandey",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "MP",
+    "name": "Mrs. Mehzabin Pathan",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "AR",
+    "name": "Abhishek Raut",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "PB",
+    "name": "Dr. Pooka Bidwai",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "DJ",
+    "name": "Deepali Jawale",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "RT",
+    "name": "Rohini Tambe",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "HN",
+    "name": "Dr. Hanamant Nayane",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "JL",
+    "name": "Dr. Jayshree Lohar",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "KPJ",
+    "name": "Dr. Kaushtub Jadhav",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "PRP",
+    "name": "Mrs. Prajakta Pendam",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "REJ",
+    "name": "Mrs. Rebbeca Jorge",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "SAP",
+    "name": "Dr. Sandeep Patil",
+    "is_active": true,
+    "not_available_at": []
+  },
+  {
+    "faculty_id": "TF",
+    "name": "Test Faculty",
+    "is_active": true,
+    "not_available_at": []
+  }
+]

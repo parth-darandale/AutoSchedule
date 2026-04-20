@@ -1,0 +1,8696 @@
+[
+  {
+    "a_idx": 29,
+    "ts_idx": 0,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 88,
+    "ts_idx": 0,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "AK"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 90,
+    "ts_idx": 0,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 102,
+    "ts_idx": 0,
+    "subject": "TOC-TUT",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 120,
+    "ts_idx": 0,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 121,
+    "ts_idx": 0,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "BM"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 138,
+    "ts_idx": 0,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 143,
+    "ts_idx": 0,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-B"
+    ],
+    "teachers": [
+      "SG"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 144,
+    "ts_idx": 0,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-IOT"
+    ],
+    "blocked_divisions": [
+      "TY-IOT"
+    ],
+    "teachers": [
+      "SCK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 146,
+    "ts_idx": 0,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-A"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-A"
+    ],
+    "teachers": [
+      "PG"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 150,
+    "ts_idx": 0,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-A"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-A"
+    ],
+    "teachers": [
+      "RT"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 156,
+    "ts_idx": 0,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-A"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A"
+    ],
+    "teachers": [
+      "SJ"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 159,
+    "ts_idx": 0,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "RRP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 164,
+    "ts_idx": 0,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 174,
+    "ts_idx": 0,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "SA"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 181,
+    "ts_idx": 0,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "AP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 182,
+    "ts_idx": 0,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 189,
+    "ts_idx": 0,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 202,
+    "ts_idx": 0,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "PB"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 0,
+    "ts_idx": 1,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 90,
+    "ts_idx": 1,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 96,
+    "ts_idx": 1,
+    "subject": "CNS",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "ML"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 159,
+    "ts_idx": 1,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "RRP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 160,
+    "ts_idx": 1,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6204"
+  },
+  {
+    "a_idx": 3,
+    "ts_idx": 2,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 4,
+    "ts_idx": 2,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 160,
+    "ts_idx": 2,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 166,
+    "ts_idx": 2,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "SA"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 179,
+    "ts_idx": 2,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "RRP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 186,
+    "ts_idx": 2,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GK"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 199,
+    "ts_idx": 2,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "PB"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 203,
+    "ts_idx": 2,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "AK"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 207,
+    "ts_idx": 2,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "RP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 213,
+    "ts_idx": 2,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 222,
+    "ts_idx": 2,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "HM"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 225,
+    "ts_idx": 2,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "SCK"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 232,
+    "ts_idx": 2,
+    "subject": "MDM-3",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "teachers": [],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": true,
+    "external_id": "EXT-TY-MDM3-MON",
+    "sessions_per_week": 1,
+    "rooms_required": 4,
+    "room": "9305, 9306, 9412, 9510"
+  },
+  {
+    "a_idx": 89,
+    "ts_idx": 3,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 91,
+    "ts_idx": 3,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 92,
+    "ts_idx": 3,
+    "subject": "ML",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "MT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 98,
+    "ts_idx": 3,
+    "subject": "CNS",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "AP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 160,
+    "ts_idx": 3,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6204"
+  },
+  {
+    "a_idx": 5,
+    "ts_idx": 4,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 14,
+    "ts_idx": 4,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 27,
+    "ts_idx": 4,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 230,
+    "ts_idx": 4,
+    "subject": "MDM-2",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-C",
+      "SY-B",
+      "SY-A",
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-C",
+      "SY-B",
+      "SY-A",
+      "SY-D"
+    ],
+    "teachers": [],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": true,
+    "external_id": "EXT-SY-MDM2-MON",
+    "sessions_per_week": 1,
+    "rooms_required": 4,
+    "room": "9305, 9306, 9412, 9510"
+  },
+  {
+    "a_idx": 1,
+    "ts_idx": 5,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "PB"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 36,
+    "ts_idx": 5,
+    "subject": "MA",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 39,
+    "ts_idx": 5,
+    "subject": "MA",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "NG"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 44,
+    "ts_idx": 5,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 45,
+    "ts_idx": 5,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "ML"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 50,
+    "ts_idx": 5,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 67,
+    "ts_idx": 5,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 78,
+    "ts_idx": 5,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 79,
+    "ts_idx": 5,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 80,
+    "ts_idx": 5,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "KK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 81,
+    "ts_idx": 5,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 194,
+    "ts_idx": 5,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GK"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 10,
+    "ts_idx": 6,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 11,
+    "ts_idx": 6,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 28,
+    "ts_idx": 6,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TeachingAss"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 36,
+    "ts_idx": 6,
+    "subject": "MA",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 52,
+    "ts_idx": 6,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 69,
+    "ts_idx": 6,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "NG"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 87,
+    "ts_idx": 6,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 217,
+    "ts_idx": 6,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 32,
+    "ts_idx": 7,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 33,
+    "ts_idx": 7,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 38,
+    "ts_idx": 7,
+    "subject": "MA",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 37,
+    "ts_idx": 8,
+    "subject": "MA",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 51,
+    "ts_idx": 8,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 52,
+    "ts_idx": 8,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 64,
+    "ts_idx": 8,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 71,
+    "ts_idx": 8,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "NG"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 82,
+    "ts_idx": 8,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "KK"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 85,
+    "ts_idx": 8,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 86,
+    "ts_idx": 8,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 100,
+    "ts_idx": 8,
+    "subject": "TOC-TUT",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "AK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 129,
+    "ts_idx": 8,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "ML"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 161,
+    "ts_idx": 8,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 164,
+    "ts_idx": 8,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 47,
+    "ts_idx": 9,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 60,
+    "ts_idx": 9,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 77,
+    "ts_idx": 9,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 78,
+    "ts_idx": 9,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 91,
+    "ts_idx": 9,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 143,
+    "ts_idx": 9,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-B"
+    ],
+    "teachers": [
+      "SG"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 147,
+    "ts_idx": 9,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-B"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-B"
+    ],
+    "teachers": [
+      "RT"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 149,
+    "ts_idx": 9,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-B"
+    ],
+    "teachers": [
+      "SJ"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 155,
+    "ts_idx": 9,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-B"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-B"
+    ],
+    "teachers": [
+      "PG"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "8888"
+  },
+  {
+    "a_idx": 161,
+    "ts_idx": 9,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 164,
+    "ts_idx": 9,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 35,
+    "ts_idx": 10,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 38,
+    "ts_idx": 10,
+    "subject": "MA",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 88,
+    "ts_idx": 10,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "AK"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 93,
+    "ts_idx": 10,
+    "subject": "ML",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "SD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 95,
+    "ts_idx": 10,
+    "subject": "ML",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6204"
+  },
+  {
+    "a_idx": 168,
+    "ts_idx": 10,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 177,
+    "ts_idx": 10,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "AP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 185,
+    "ts_idx": 10,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 197,
+    "ts_idx": 10,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 212,
+    "ts_idx": 10,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "RP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 220,
+    "ts_idx": 10,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 221,
+    "ts_idx": 10,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "SCK"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 224,
+    "ts_idx": 10,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "HM"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 233,
+    "ts_idx": 11,
+    "subject": "MDM-3",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "teachers": [],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": true,
+    "external_id": "EXT-TY-MDM3-TUES",
+    "sessions_per_week": 1,
+    "rooms_required": 4,
+    "room": "9305, 9306, 9412, 9510"
+  },
+  {
+    "a_idx": 4,
+    "ts_idx": 12,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 7,
+    "ts_idx": 12,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 24,
+    "ts_idx": 12,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 41,
+    "ts_idx": 12,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 42,
+    "ts_idx": 12,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 56,
+    "ts_idx": 12,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 75,
+    "ts_idx": 12,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 2,
+    "ts_idx": 13,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "ShreyaM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 3,
+    "ts_idx": 13,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 4,
+    "ts_idx": 13,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 89,
+    "ts_idx": 13,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 91,
+    "ts_idx": 13,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6204"
+  },
+  {
+    "a_idx": 94,
+    "ts_idx": 13,
+    "subject": "ML",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "BM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6205"
+  },
+  {
+    "a_idx": 109,
+    "ts_idx": 13,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "SD"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 110,
+    "ts_idx": 13,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "MT"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 124,
+    "ts_idx": 13,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "ML"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 127,
+    "ts_idx": 13,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 141,
+    "ts_idx": 13,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-B"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-B"
+    ],
+    "teachers": [
+      "PG"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 145,
+    "ts_idx": 13,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-IOT"
+    ],
+    "blocked_divisions": [
+      "TY-IOT"
+    ],
+    "teachers": [
+      "SCK"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 152,
+    "ts_idx": 13,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-A"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A"
+    ],
+    "teachers": [
+      "SJ"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 153,
+    "ts_idx": 13,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-B"
+    ],
+    "teachers": [
+      "SG"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 154,
+    "ts_idx": 13,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-A"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-A"
+    ],
+    "teachers": [
+      "RT"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 162,
+    "ts_idx": 13,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GBS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6416"
+  },
+  {
+    "a_idx": 187,
+    "ts_idx": 13,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 0,
+    "ts_idx": 14,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 2,
+    "ts_idx": 14,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "ShreyaM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 3,
+    "ts_idx": 14,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 5,
+    "ts_idx": 14,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 40,
+    "ts_idx": 14,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 41,
+    "ts_idx": 14,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 59,
+    "ts_idx": 14,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 74,
+    "ts_idx": 14,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 89,
+    "ts_idx": 14,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6204"
+  },
+  {
+    "a_idx": 94,
+    "ts_idx": 14,
+    "subject": "ML",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "BM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6205"
+  },
+  {
+    "a_idx": 99,
+    "ts_idx": 14,
+    "subject": "CNS",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6416"
+  },
+  {
+    "a_idx": 178,
+    "ts_idx": 14,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "SA"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 206,
+    "ts_idx": 14,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "RP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 218,
+    "ts_idx": 14,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GK"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "8888"
+  },
+  {
+    "a_idx": 0,
+    "ts_idx": 15,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 2,
+    "ts_idx": 15,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "ShreyaM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 5,
+    "ts_idx": 15,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 163,
+    "ts_idx": 15,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 235,
+    "ts_idx": 15,
+    "subject": "MDM-3-LAB",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "teachers": [],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": true,
+    "external_id": "EXT-TY-MDM3-LAB-TUES",
+    "sessions_per_week": 1,
+    "rooms_required": 3,
+    "room": "9305, 9306, 9412"
+  },
+  {
+    "a_idx": 45,
+    "ts_idx": 16,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "ML"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 58,
+    "ts_idx": 16,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 103,
+    "ts_idx": 16,
+    "subject": "TOC-TUT",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 106,
+    "ts_idx": 16,
+    "subject": "TOC-TUT",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 112,
+    "ts_idx": 16,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "SD"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 119,
+    "ts_idx": 16,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 133,
+    "ts_idx": 16,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 158,
+    "ts_idx": 16,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "SA"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 165,
+    "ts_idx": 16,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 47,
+    "ts_idx": 17,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 51,
+    "ts_idx": 17,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 72,
+    "ts_idx": 17,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 108,
+    "ts_idx": 17,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "MT"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 125,
+    "ts_idx": 17,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 140,
+    "ts_idx": 17,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-A"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-A"
+    ],
+    "teachers": [
+      "RT"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 142,
+    "ts_idx": 17,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-A"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A"
+    ],
+    "teachers": [
+      "SJ"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 145,
+    "ts_idx": 17,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-IOT"
+    ],
+    "blocked_divisions": [
+      "TY-IOT"
+    ],
+    "teachers": [
+      "SCK"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 151,
+    "ts_idx": 17,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-B"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-B"
+    ],
+    "teachers": [
+      "PG"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 153,
+    "ts_idx": 17,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-B"
+    ],
+    "teachers": [
+      "SG"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "8888"
+  },
+  {
+    "a_idx": 161,
+    "ts_idx": 17,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 162,
+    "ts_idx": 17,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GBS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 90,
+    "ts_idx": 18,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 93,
+    "ts_idx": 18,
+    "subject": "ML",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "SD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 99,
+    "ts_idx": 18,
+    "subject": "CNS",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 171,
+    "ts_idx": 18,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "RRP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 173,
+    "ts_idx": 18,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 192,
+    "ts_idx": 18,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 193,
+    "ts_idx": 18,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 201,
+    "ts_idx": 18,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "RP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 214,
+    "ts_idx": 18,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "HM"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 215,
+    "ts_idx": 18,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "GK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 234,
+    "ts_idx": 19,
+    "subject": "MDM-3",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "teachers": [],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": true,
+    "external_id": "EXT-TY-MDM3-WED",
+    "sessions_per_week": 1,
+    "rooms_required": 4,
+    "room": "9305, 9306, 9412, 9510"
+  },
+  {
+    "a_idx": 1,
+    "ts_idx": 20,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "PB"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 22,
+    "ts_idx": 20,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 28,
+    "ts_idx": 20,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TeachingAss"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 29,
+    "ts_idx": 20,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 43,
+    "ts_idx": 20,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 46,
+    "ts_idx": 20,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 50,
+    "ts_idx": 20,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 53,
+    "ts_idx": 20,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "SD"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 54,
+    "ts_idx": 20,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 57,
+    "ts_idx": 20,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 65,
+    "ts_idx": 20,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 76,
+    "ts_idx": 20,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 80,
+    "ts_idx": 20,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "KK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 84,
+    "ts_idx": 20,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 87,
+    "ts_idx": 20,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 1,
+    "ts_idx": 21,
+    "subject": "CPPS",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "PB"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 184,
+    "ts_idx": 21,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 15,
+    "ts_idx": 22,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 17,
+    "ts_idx": 22,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 20,
+    "ts_idx": 22,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 30,
+    "ts_idx": 22,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "AMM"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 43,
+    "ts_idx": 22,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 48,
+    "ts_idx": 22,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 49,
+    "ts_idx": 22,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 53,
+    "ts_idx": 22,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "SD"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 55,
+    "ts_idx": 22,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 62,
+    "ts_idx": 22,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "NG"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 82,
+    "ts_idx": 22,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "KK"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 86,
+    "ts_idx": 22,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 172,
+    "ts_idx": 22,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 195,
+    "ts_idx": 22,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 223,
+    "ts_idx": 22,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "GK"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 228,
+    "ts_idx": 22,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "HM"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "8888"
+  },
+  {
+    "a_idx": 101,
+    "ts_idx": 24,
+    "subject": "TOC-TUT",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "AK"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 107,
+    "ts_idx": 24,
+    "subject": "TOC-TUT",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 111,
+    "ts_idx": 24,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "SD"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 115,
+    "ts_idx": 24,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "MT"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 118,
+    "ts_idx": 24,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "BM"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 122,
+    "ts_idx": 24,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 126,
+    "ts_idx": 24,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "ML"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 130,
+    "ts_idx": 24,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 132,
+    "ts_idx": 24,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "AP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 135,
+    "ts_idx": 24,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 146,
+    "ts_idx": 24,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-A"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-A"
+    ],
+    "teachers": [
+      "PG"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 148,
+    "ts_idx": 24,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-A"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A"
+    ],
+    "teachers": [
+      "SG"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 150,
+    "ts_idx": 24,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-A"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-A"
+    ],
+    "teachers": [
+      "RT"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 152,
+    "ts_idx": 24,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-A"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A"
+    ],
+    "teachers": [
+      "SJ"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 163,
+    "ts_idx": 24,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 216,
+    "ts_idx": 24,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "SCK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 13,
+    "ts_idx": 25,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 23,
+    "ts_idx": 25,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "TeachingAss"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "8888"
+  },
+  {
+    "a_idx": 163,
+    "ts_idx": 25,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 167,
+    "ts_idx": 26,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "RRP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 191,
+    "ts_idx": 26,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 196,
+    "ts_idx": 26,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 200,
+    "ts_idx": 26,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "AK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 205,
+    "ts_idx": 26,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "PB"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 209,
+    "ts_idx": 26,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 227,
+    "ts_idx": 26,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "HM"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 229,
+    "ts_idx": 26,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "SCK"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 236,
+    "ts_idx": 26,
+    "subject": "MDM-3-LAB",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A",
+      "TY-D",
+      "TY-IOT",
+      "TY-B",
+      "TY-C",
+      "TY-A",
+      "TY-CGG-A",
+      "TY-CGG-B",
+      "TY-DMW-B"
+    ],
+    "teachers": [],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": true,
+    "external_id": "EXT-TY-MDM3-LAB-THURS",
+    "sessions_per_week": 1,
+    "rooms_required": 3,
+    "room": "9305, 9306, 9412"
+  },
+  {
+    "a_idx": 95,
+    "ts_idx": 27,
+    "subject": "ML",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 97,
+    "ts_idx": 27,
+    "subject": "CNS",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 98,
+    "ts_idx": 27,
+    "subject": "CNS",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "AP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 18,
+    "ts_idx": 28,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 19,
+    "ts_idx": 28,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 24,
+    "ts_idx": 28,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 25,
+    "ts_idx": 28,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "TeachingAss"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 26,
+    "ts_idx": 28,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "AMM"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 27,
+    "ts_idx": 28,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 231,
+    "ts_idx": 28,
+    "subject": "MDM-2",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-C",
+      "SY-B",
+      "SY-A",
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-C",
+      "SY-B",
+      "SY-A",
+      "SY-D"
+    ],
+    "teachers": [],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": true,
+    "external_id": "EXT-SY-MDM2-THURS",
+    "sessions_per_week": 1,
+    "rooms_required": 4,
+    "room": "9305, 9306, 9412, 9510"
+  },
+  {
+    "a_idx": 32,
+    "ts_idx": 29,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 34,
+    "ts_idx": 29,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 39,
+    "ts_idx": 29,
+    "subject": "MA",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "NG"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 46,
+    "ts_idx": 29,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 61,
+    "ts_idx": 29,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 76,
+    "ts_idx": 29,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 79,
+    "ts_idx": 29,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 170,
+    "ts_idx": 29,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "SA"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 190,
+    "ts_idx": 29,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GK"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 198,
+    "ts_idx": 29,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "AK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 208,
+    "ts_idx": 29,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "PB"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 210,
+    "ts_idx": 29,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 12,
+    "ts_idx": 30,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 16,
+    "ts_idx": 30,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 20,
+    "ts_idx": 30,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 21,
+    "ts_idx": 30,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "TeachingAss"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 26,
+    "ts_idx": 30,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "AMM"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 31,
+    "ts_idx": 30,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 32,
+    "ts_idx": 30,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 34,
+    "ts_idx": 30,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 35,
+    "ts_idx": 30,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 169,
+    "ts_idx": 30,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "RRP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 204,
+    "ts_idx": 30,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "RP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "8888"
+  },
+  {
+    "a_idx": 33,
+    "ts_idx": 31,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 34,
+    "ts_idx": 31,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 35,
+    "ts_idx": 31,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 162,
+    "ts_idx": 31,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GBS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 6,
+    "ts_idx": 32,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 25,
+    "ts_idx": 32,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "TeachingAss"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 48,
+    "ts_idx": 32,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "AM"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 55,
+    "ts_idx": 32,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 66,
+    "ts_idx": 32,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 75,
+    "ts_idx": 32,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 85,
+    "ts_idx": 32,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AR"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 92,
+    "ts_idx": 32,
+    "subject": "ML",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "MT"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 105,
+    "ts_idx": 32,
+    "subject": "TOC-TUT",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 116,
+    "ts_idx": 32,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "BM"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 139,
+    "ts_idx": 32,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "AP"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 154,
+    "ts_idx": 32,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-A"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-A"
+    ],
+    "teachers": [
+      "RT"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 155,
+    "ts_idx": 32,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-B"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-B"
+    ],
+    "teachers": [
+      "PG"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 156,
+    "ts_idx": 32,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-A"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A"
+    ],
+    "teachers": [
+      "SJ"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 157,
+    "ts_idx": 32,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-B"
+    ],
+    "teachers": [
+      "SG"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 158,
+    "ts_idx": 32,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "SA"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 165,
+    "ts_idx": 32,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 176,
+    "ts_idx": 32,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 6,
+    "ts_idx": 33,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 96,
+    "ts_idx": 33,
+    "subject": "CNS",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "ML"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 97,
+    "ts_idx": 33,
+    "subject": "CNS",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6201"
+  },
+  {
+    "a_idx": 136,
+    "ts_idx": 33,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "DJ"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 158,
+    "ts_idx": 33,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "SA"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6202"
+  },
+  {
+    "a_idx": 165,
+    "ts_idx": 33,
+    "subject": "STQA",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-D"
+    ],
+    "blocked_divisions": [
+      "FY-D"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6204"
+  },
+  {
+    "a_idx": 6,
+    "ts_idx": 34,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-C"
+    ],
+    "blocked_divisions": [
+      "FY1-C"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 88,
+    "ts_idx": 34,
+    "subject": "TOC",
+    "year": "TY",
+    "duration": 1,
+    "divisions": [
+      "TY-A"
+    ],
+    "blocked_divisions": [
+      "TY-A"
+    ],
+    "teachers": [
+      "AK"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 104,
+    "ts_idx": 34,
+    "subject": "TOC-TUT",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "KD"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 113,
+    "ts_idx": 34,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "MT"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 114,
+    "ts_idx": 34,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "SD"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 117,
+    "ts_idx": 34,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 123,
+    "ts_idx": 34,
+    "subject": "MLL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "BM"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 128,
+    "ts_idx": 34,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 131,
+    "ts_idx": 34,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-B"
+    ],
+    "blocked_divisions": [
+      "TY-B"
+    ],
+    "teachers": [
+      "ML"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 134,
+    "ts_idx": 34,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-C"
+    ],
+    "blocked_divisions": [
+      "TY-C"
+    ],
+    "teachers": [
+      "AP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 140,
+    "ts_idx": 34,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-A"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-A"
+    ],
+    "teachers": [
+      "RT"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 144,
+    "ts_idx": 34,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-IOT"
+    ],
+    "blocked_divisions": [
+      "TY-IOT"
+    ],
+    "teachers": [
+      "SCK"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 149,
+    "ts_idx": 34,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-B"
+    ],
+    "teachers": [
+      "SJ"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 151,
+    "ts_idx": 34,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-B"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-B"
+    ],
+    "teachers": [
+      "PG"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 157,
+    "ts_idx": 34,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-B"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-B"
+    ],
+    "teachers": [
+      "SG"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 180,
+    "ts_idx": 34,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "KT"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 188,
+    "ts_idx": 34,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-C"
+    ],
+    "blocked_divisions": [
+      "FY-C"
+    ],
+    "teachers": [
+      "MP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 226,
+    "ts_idx": 34,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-A"
+    ],
+    "blocked_divisions": [
+      "FY-A"
+    ],
+    "teachers": [
+      "GK"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "8888"
+  },
+  {
+    "a_idx": 8,
+    "ts_idx": 36,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "HT"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 9,
+    "ts_idx": 36,
+    "subject": "DEL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 22,
+    "ts_idx": 36,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "DeepaliP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 23,
+    "ts_idx": 36,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-B"
+    ],
+    "blocked_divisions": [
+      "FY1-B"
+    ],
+    "teachers": [
+      "TeachingAss"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 30,
+    "ts_idx": 36,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "AMM"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 31,
+    "ts_idx": 36,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TS"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 40,
+    "ts_idx": 36,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 44,
+    "ts_idx": 36,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 49,
+    "ts_idx": 36,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "DP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 63,
+    "ts_idx": 36,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 70,
+    "ts_idx": 36,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "NG"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 73,
+    "ts_idx": 36,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "BM"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 74,
+    "ts_idx": 36,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 77,
+    "ts_idx": 36,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "ShivaniP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 83,
+    "ts_idx": 36,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "KK"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 84,
+    "ts_idx": 36,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 147,
+    "ts_idx": 37,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-B"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-B"
+    ],
+    "teachers": [
+      "RT"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "8888"
+  },
+  {
+    "a_idx": 159,
+    "ts_idx": 37,
+    "subject": "CC",
+    "year": "FY",
+    "duration": 1,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "RRP"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 7,
+    "ts_idx": 38,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 21,
+    "ts_idx": 38,
+    "subject": "CPPSL",
+    "year": "FY1",
+    "duration": 2,
+    "divisions": [
+      "FY1-A"
+    ],
+    "blocked_divisions": [
+      "FY1-A"
+    ],
+    "teachers": [
+      "TeachingAss"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6009"
+  },
+  {
+    "a_idx": 33,
+    "ts_idx": 38,
+    "subject": "DS",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "AshwiniM"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6103"
+  },
+  {
+    "a_idx": 42,
+    "ts_idx": 38,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "SC"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6010"
+  },
+  {
+    "a_idx": 54,
+    "ts_idx": 38,
+    "subject": "DSL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "AJ"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6104"
+  },
+  {
+    "a_idx": 68,
+    "ts_idx": 38,
+    "subject": "MAL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-D"
+    ],
+    "blocked_divisions": [
+      "SY-D"
+    ],
+    "teachers": [
+      "NG"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6115"
+  },
+  {
+    "a_idx": 72,
+    "ts_idx": 38,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "CN"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6118"
+  },
+  {
+    "a_idx": 73,
+    "ts_idx": 38,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-A"
+    ],
+    "blocked_divisions": [
+      "SY-A"
+    ],
+    "teachers": [
+      "BM"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6119"
+  },
+  {
+    "a_idx": 81,
+    "ts_idx": 38,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "SV"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6120"
+  },
+  {
+    "a_idx": 83,
+    "ts_idx": 38,
+    "subject": "DEVL",
+    "year": "SY",
+    "duration": 2,
+    "divisions": [
+      "SY-C"
+    ],
+    "blocked_divisions": [
+      "SY-C"
+    ],
+    "teachers": [
+      "KK"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6206"
+  },
+  {
+    "a_idx": 137,
+    "ts_idx": 38,
+    "subject": "CNSL",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-D"
+    ],
+    "blocked_divisions": [
+      "TY-D"
+    ],
+    "teachers": [
+      "AP"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6208"
+  },
+  {
+    "a_idx": 141,
+    "ts_idx": 38,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-CGG-B"
+    ],
+    "blocked_divisions": [
+      "TY-CGG-B"
+    ],
+    "teachers": [
+      "PG"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6209"
+  },
+  {
+    "a_idx": 142,
+    "ts_idx": 38,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-A"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A"
+    ],
+    "teachers": [
+      "SJ"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6210"
+  },
+  {
+    "a_idx": 148,
+    "ts_idx": 38,
+    "subject": "PEC-I-LAB",
+    "year": "TY",
+    "duration": 2,
+    "divisions": [
+      "TY-DMW-A"
+    ],
+    "blocked_divisions": [
+      "TY-DMW-A"
+    ],
+    "teachers": [
+      "SG"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": true,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6211"
+  },
+  {
+    "a_idx": 175,
+    "ts_idx": 38,
+    "subject": "CCL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "RRP"
+    ],
+    "batch": 3,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6216"
+  },
+  {
+    "a_idx": 183,
+    "ts_idx": 38,
+    "subject": "STQAL",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "SO"
+    ],
+    "batch": 1,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6218"
+  },
+  {
+    "a_idx": 211,
+    "ts_idx": 38,
+    "subject": "PEC-5",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "PB"
+    ],
+    "batch": 4,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6221"
+  },
+  {
+    "a_idx": 219,
+    "ts_idx": 38,
+    "subject": "PEC-6",
+    "year": "FY",
+    "duration": 2,
+    "divisions": [
+      "FY-B"
+    ],
+    "blocked_divisions": [
+      "FY-B"
+    ],
+    "teachers": [
+      "HM"
+    ],
+    "batch": 2,
+    "is_lab": true,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 1,
+    "rooms_required": 1,
+    "room": "6222"
+  },
+  {
+    "a_idx": 7,
+    "ts_idx": 39,
+    "subject": "DECO",
+    "year": "FY1",
+    "duration": 1,
+    "divisions": [
+      "FY1-D"
+    ],
+    "blocked_divisions": [
+      "FY1-D"
+    ],
+    "teachers": [
+      "TD"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 3,
+    "rooms_required": 1,
+    "room": "6102"
+  },
+  {
+    "a_idx": 37,
+    "ts_idx": 39,
+    "subject": "MA",
+    "year": "SY",
+    "duration": 1,
+    "divisions": [
+      "SY-B"
+    ],
+    "blocked_divisions": [
+      "SY-B"
+    ],
+    "teachers": [
+      "PS"
+    ],
+    "batch": null,
+    "is_lab": false,
+    "is_elective": false,
+    "is_external": false,
+    "external_id": null,
+    "sessions_per_week": 2,
+    "rooms_required": 1,
+    "room": "6103"
+  }
+]
